@@ -30,6 +30,10 @@ Buscar productos por código.
 
 Eliminar productos.
 
+## REQ-007
+
+El sistema deberá alertar cuando un producto tenga menos de cinco unidades disponibles.
+
 ---
 
 # Requisitos No Funcionales
